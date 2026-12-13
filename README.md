@@ -4,7 +4,7 @@ Model files that the Hummit app downloads. Assets are attached to the releases o
 
 | File | What it is | Base | License |
 | --- | --- | --- | --- |
-| `tools-0.8b.gguf`, `tools-2b.gguf`, `tools-4b.gguf` | LoRA adapters that turn Korean editing requests into tool calls | [Qwen3.5](https://huggingface.co/Qwen) 0.8B / 2B / 4B (Apache-2.0) | Apache-2.0 |
+| `tools-0.8b.gguf`, `tools-2b.gguf`, `tools-4b.gguf` | LoRA adapters that turn Korean editing requests into tool calls (experimental, not used by the app: they refuse too few out-of-scope requests) | [Qwen3.5](https://huggingface.co/Qwen) 0.8B / 2B / 4B (Apache-2.0) | Apache-2.0 |
 | `lyrics-0.8b.gguf`, `lyrics-2b.gguf`, `lyrics-4b.gguf` | LoRA adapters that write Korean lyric lines with a given syllable count | same | Apache-2.0 |
 | `amt-small-q8.gguf` | Accompaniment model, converted to GGUF and quantised to Q8 (modified from the original) | [stanford-crfm/music-small-800k](https://huggingface.co/stanford-crfm/music-small-800k), Anticipatory Music Transformer (Apache-2.0) | Apache-2.0 |
 
